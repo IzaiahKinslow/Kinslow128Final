@@ -1,0 +1,174 @@
+body {
+  font-family: Georgia, serif;
+  background-color: #1f130c;
+  color: #f3e6c8;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 16px;
+  line-height: 1.5;
+}
+
+header {
+  text-align: center;
+  padding: 30px 0 10px 0;
+}
+
+h1 {
+  font-size: 40px;
+  letter-spacing: 2px;
+  color: #e0b04a;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #d2bf94;
+}
+
+h2 {
+  font-size: 22px;
+  margin-top: 30px;
+  border-bottom: 2px solid #5a3d24;
+  padding-bottom: 6px;
+}
+
+/* the add form uses grid: two input columns and one button column */
+.add-box {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr auto;
+  gap: 12px;
+  align-items: end;
+  background-color: #3a2616;
+  padding: 18px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #d2bf94;
+}
+
+input, select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  font-size: 16px;
+  background-color: #1f130c;
+  color: #f3e6c8;
+  border: 2px solid #5a3d24;
+  border-radius: 6px;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #e0b04a;
+}
+
+button {
+  padding: 10px 16px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+.add-btn {
+  background-color: #b8862b;
+}
+
+.add-btn:hover {
+  background-color: #d9a63f;
+}
+
+.edit-btn {
+  background-color: #4a7a3a;
+}
+
+.edit-btn:hover {
+  background-color: #5f9b4b;
+}
+
+.delete-btn {
+  background-color: #a8322d;
+}
+
+.delete-btn:hover {
+  background-color: #d04840;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* each character is a flex row: info on the left, buttons on the right */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3a2616;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border-left: 5px solid #b8862b;
+}
+
+li:hover {
+  background-color: #4d3320;
+}
+
+.char-title {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.char-build {
+  display: block;
+  font-size: 14px;
+  color: #e8c26a;
+  margin-top: 2px;
+}
+
+.char-stats {
+  display: block;
+  font-size: 13px;
+  color: #d2bf94;
+  margin-top: 4px;
+}
+
+.char-buttons button {
+  margin-left: 6px;
+}
+
+footer {
+  text-align: center;
+  color: #a89270;
+  padding: 20px 0;
+}
+
+/* phone screens: stack the form and the buttons */
+@media (max-width: 600px) {
+  .add-box {
+    grid-template-columns: 1fr;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .char-buttons {
+    margin-top: 10px;
+  }
+
+  .char-buttons button {
+    margin-left: 0;
+    margin-right: 6px;
+  }
+}

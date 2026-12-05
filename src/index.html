@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dungeon Roster - D&D Character Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Dungeon Roster</h1>
+    <p>Build your D&amp;D characters here. Give each hero a name, a race, and a class, then save them to your roster. You can edit or delete them any time.</p>
+  </header>
+
+  <main>
+    <section class="add-box">
+      <div class="field">
+        <label for="title-input">Character name</label>
+        <input type="text" id="title-input" placeholder="Example: Thorin">
+      </div>
+
+      <div class="field">
+        <label for="race-select">Race</label>
+        <select id="race-select">
+          <option value="">Pick one</option>
+          <option>Human</option>
+          <option>Elf</option>
+          <option>Dwarf</option>
+          <option>Halfling</option>
+          <option>Gnome</option>
+          <option>Half-Orc</option>
+          <option>Tiefling</option>
+          <option>Dragonborn</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="class-select">Class</label>
+        <select id="class-select">
+          <option value="">Pick one</option>
+          <option>Barbarian</option>
+          <option>Bard</option>
+          <option>Cleric</option>
+          <option>Druid</option>
+          <option>Fighter</option>
+          <option>Monk</option>
+          <option>Paladin</option>
+          <option>Ranger</option>
+          <option>Rogue</option>
+          <option>Sorcerer</option>
+          <option>Warlock</option>
+          <option>Wizard</option>
+        </select>
+      </div>
+
+      <button class="add-btn" onclick="addItem()">Add Character</button>
+    </section>
+
+    <section>
+      <h2>My Characters</h2>
+      <ul id="item-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Izaiah Kinslow</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
